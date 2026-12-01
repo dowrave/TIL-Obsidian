@@ -41,5 +41,8 @@
   "1. Projects, Ongoing/README.md": "LiFilePen",
   "2. Area/음악/서적": "LiBook",
   "5. Event Note For Calendar": "LiFolder",
-  "2. Area/게임/서적": "LiBook"
+  "2. Area/게임/서적": "LiFolder",
+  "2. Area/게임": "LiFolder",
+  "2. Area/게임/서적/누구나 쉽게 시작하는 게임 디자인 & 페이퍼 프로토타입": "LiBook",
+  "2. Area/게임/서적/유리링의 실전 게임 시스템 기획": "LiBook"
 }
