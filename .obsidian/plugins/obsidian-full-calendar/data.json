@@ -2,28 +2,28 @@
   "calendarSources": [
     {
       "type": "local",
-      "color": "#517af5",
+      "color": "#010e37",
       "directory": "5. Event Note For Calendar/01_작업"
     },
     {
       "type": "local",
-      "color": "#c2ffd0",
-      "directory": "5. Event Note For Calendar/02_독서"
-    },
-    {
-      "type": "local",
-      "color": "#cc6a19",
+      "color": "#2f3f60",
       "directory": "5. Event Note For Calendar/03_알바"
     },
     {
       "type": "local",
-      "color": "#f9f8d7",
+      "color": "#787878",
       "directory": "5. Event Note For Calendar/04_기타"
     },
     {
       "type": "local",
-      "color": "#d91aff",
+      "color": "#58486a",
       "directory": "5. Event Note For Calendar/05_감상"
+    },
+    {
+      "type": "local",
+      "color": "#006a85",
+      "directory": "5. Event Note For Calendar/02_학습"
     }
   ],
   "defaultCalendar": 0,
