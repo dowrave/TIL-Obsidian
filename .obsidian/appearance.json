@@ -5,7 +5,8 @@
   "baseFontSize": 16,
   "enabledCssSnippets": [
     "extended-colorschemes",
-    "image-background"
+    "image-background",
+    "table-in-list"
   ],
   "showRibbon": true
 }

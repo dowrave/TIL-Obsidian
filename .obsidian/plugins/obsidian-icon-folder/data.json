@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "LiBookOpen",
       "LiComputer",
       "LiPencil",
       "LiMusic",
-      "LiBrain",
-      "📚"
+      "LiBrain"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -52,5 +52,6 @@
   "2. Area/심리, 뇌": "LiBrain",
   "2. Area/음악": "LiMusic",
   "2. Area/이야기, 작법": "LiPencil",
-  "2. Area/컴퓨터": "LiComputer"
+  "2. Area/컴퓨터": "LiComputer",
+  "2. Area/게임/서적/유리링의 실전 게임 시스템 기획/Part 4. 규칙 설계": "LiBookOpen"
 }
