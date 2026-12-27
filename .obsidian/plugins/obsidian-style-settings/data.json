@@ -44,7 +44,12 @@
   "things-style@@h5-underline": false,
   "things-style@@h3-color": "#1FAF79",
   "things-style@@h4-color": "#2BC853",
-  "things-style@@h5-color": "#6C8E6E",
+  "things-style@@h5-color": "#92C895",
   "things-style@@text-highlight-bg-d": "#F5F2C1",
-  "things-style@@strong-color": "#E5C81F"
+  "things-style@@strong-color": "#E5C81F",
+  "things-style@@h1-size": "1.8em",
+  "things-style@@h2-size": "1.6em",
+  "things-style@@h3-size": "1.4em",
+  "things-style@@h4-size": "1.3em",
+  "things-style@@h5-size": "1.2em"
 }
